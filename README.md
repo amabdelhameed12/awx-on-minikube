@@ -73,7 +73,7 @@ kubectl get secret awx-ubuntu-admin-password -n ansible-awx \
 
 ## Screenshots
 
-_Add your own screenshots here (AWX dashboard, an inventory, a job template run)._
+![AWX dashboard](awx-dashboard.png)
 
 ## References
 
