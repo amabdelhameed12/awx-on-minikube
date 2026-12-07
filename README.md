@@ -1,8 +1,8 @@
-# AWX on Minikube (Ansible AWX Operator) - Vagrant + Bash
+# AWX on Minikube (AWX Operator) - Vagrant + Bash
 
 Installing Ansible AWX (the open source upstream of Red Hat Ansible Automation Platform) on a single Ubuntu VM, running on a minikube cluster and deployed with the AWX Operator. The VM comes from Vagrant and the install is split into three small scripts.
 
-This was one of the projects of the Senior Academy DevOps workshop (2026). The installation steps follow the reference guide that the instructor shared in the workshop ([Install-Ansible-AWX](https://github.com/abdelrahmanonline4/Install-Ansible-AWX)), which I reused with his permission. In this repo I put the steps in scripts, added the Vagrant VM, pinned the versions and wrote the notes below.
+The install steps are put into scripts, the versions are pinned and the VM is created with Vagrant, so the whole setup can be repeated from scratch.
 
 ## Architecture
 
@@ -75,6 +75,7 @@ kubectl get secret awx-ubuntu-admin-password -n ansible-awx \
 
 _Add your own screenshots here (AWX dashboard, an inventory, a job template run)._
 
-## Credits
+## References
 
-Reference guide by the workshop instructor: [abdelrahmanonline4/Install-Ansible-AWX](https://github.com/abdelrahmanonline4/Install-Ansible-AWX).
+- [AWX Operator](https://github.com/ansible/awx-operator) (official install docs)
+- [minikube](https://minikube.sigs.k8s.io/docs/start/) docs
